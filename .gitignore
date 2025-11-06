@@ -1,0 +1,17 @@
+# Ignore node modules
+node_modules/
+
+# Ignore build folders
+dist/
+build/
+
+# Ignore environment and system files
+.env
+.DS_Store
+Thumbs.db
+
+# Optional: ignore parcel and temp files
+.cache/
+.parcel-cache/
+*.pem
+node_modules/ 
